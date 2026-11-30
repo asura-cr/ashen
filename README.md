@@ -80,3 +80,9 @@ python main.py
 2. Launch .exe
 
 
+# Zine
+<img width="1414" height="2000" alt="ASHEN (1)" src="https://github.com/user-attachments/assets/4abd18ac-3b8a-440b-b463-22769255ffe3" />
+
+
+
+
